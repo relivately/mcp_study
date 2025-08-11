@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <title>MCP 聊天前端</title>
+    <style>
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            font-family: Arial, sans-serif;
+        }
+        .form-group {
+            margin-bottom: 15px;
+        }
+        .form-group label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+        .form-group input, .form-group select {
+            width: 100%;
+            padding: 8px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            box-sizing: border-box;
+        }
+        .btn {
+            background-color: #007bff;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        .btn:hover {
+            background-color: #0056b3;
+        }
+        .result {
+            margin-top: 20px;
+            padding: 15px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            background-color: #f9f9f9;
+            white-space: pre-wrap;
+        }
+        .hidden {
+            display: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>MCP 聊天前端</h2>
+        
+        <div class="form-group">
+            <label for="service">选择服务:</label>
+            <select id="service">
+                <option value="server/server.py">天气查询</option>
+                <option value="server/server4.py">地理位置查询</option>
+                <option value="server/server2.py">数据库查询</option>
+                <option value="server/server3.py">文件合并</option>
+                <option value="server/server5.py">图片翻译</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="query">查询内容:</label>
+            <input type="text" id="query" placeholder="请输入问题...">
+        </div>
+
+        <button class="btn" onclick="sendQuery()">发送</button>
+        
+        <div id="result" class="result hidden"></div>
+    </div>
+
+    <script>
+        function sendQuery() {
+            const query = document.getElementById('query').value;
+            const service = document.getElementById('service').value;
+            const resultDiv = document.getElementById('result');
+            
+            if (!query.trim()) {
+                alert('请输入查询内容');
+                return;
+            }
+
+            resultDiv.classList.remove('hidden');
+            resultDiv.innerText = '正在处理请求...';
+
+            fetch('/chat', {
+                method: 'POST',
+                headers: {'Content-Type': 'application/json'},
+                body: JSON.stringify({query, service})
+            })
+            .then(res => res.json())
+            .then(data => {
+                resultDiv.innerText = data.response;
+            })
+            .catch(error => {
+                resultDiv.innerText = '请求失败: ' + error.message;
+            });
+        }
+    </script>
+</body>
+</html>

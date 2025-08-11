@@ -1,0 +1,150 @@
+[query_weather] called with city=hangzhou
+[fetch_weather] called with city=hangzhou
+[fetch_weather] params={'q': 'hangzhou', 'appid': 'b322c305853216df8708d29ae81459f1', 'units': 'metric', 'lang': 'zh_cn'}
+[fetch_weather] HTTP status: 200
+[fetch_weather] Response text: {"coord":{"lon":120.1614,"lat":30.2937},"weather":[{"id":804,"main":"Clouds","description":"阴，多云","icon":"04d"}],"base":"stations","main":{"temp":29.65,"feels_like":36.65,"temp_min":29.65,"temp_max":29.65,"pressure":1004,"humidity":82,"sea_level":1004,"grnd_level":1002},"visibility":10000,"wind":{"speed":4.7,"deg":44,"gust":7.69},"clouds":{"all":99},"dt":1753406582,"sys":{"country":"CN","sunrise":1753391596,"sunset":1753441090},"timezone":28800,"id":1808926,"name":"Hangzhou","cod":200}
+[fetch_weather] Response JSON: {'coord': {'lon': 120.1614, 'lat': 30.2937}, 'weather': [{'id': 804, 'main': 'Clouds', 'description': '阴，多云', 'icon': '04d'}], 'base': 'stations', 'main': {'temp': 29.65, 'feels_like': 36.65, 'temp_min': 29.65, 'temp_max': 29.65, 'pressure': 1004, 'humidity': 82, 'sea_level': 1004, 'grnd_level': 1002}, 'visibility': 10000, 'wind': {'speed': 4.7, 'deg': 44, 'gust': 7.69}, 'clouds': {'all': 99}, 'dt': 1753406582, 'sys': {'country': 'CN', 'sunrise': 1753391596, 'sunset': 1753441090}, 'timezone': 28800, 'id': 1808926, 'name': 'Hangzhou', 'cod': 200}
+[query_weather] fetch_weather returned: {'coord': {'lon': 120.1614, 'lat': 30.2937}, 'weather': [{'id': 804, 'main': 'Clouds', 'description': '阴，多云', 'icon': '04d'}], 'base': 'stations', 'main': {'temp': 29.65, 'feels_like': 36.65, 'temp_min': 29.65, 'temp_max': 29.65, 'pressure': 1004, 'humidity': 82, 'sea_level': 1004, 'grnd_level': 1002}, 'visibility': 10000, 'wind': {'speed': 4.7, 'deg': 44, 'gust': 7.69}, 'clouds': {'all': 99}, 'dt': 1753406582, 'sys': {'country': 'CN', 'sunrise': 1753391596, 'sunset': 1753441090}, 'timezone': 28800, 'id': 1808926, 'name': 'Hangzhou', 'cod': 200}
+[format_weather] called with data={'coord': {'lon': 120.1614, 'lat': 30.2937}, 'weather': [{'id': 804, 'main': 'Clouds', 'description': '阴，多云', 'icon': '04d'}], 'base': 'stations', 'main': {'temp': 29.65, 'feels_like': 36.65, 'temp_min': 29.65, 'temp_max': 29.65, 'pressure': 1004, 'humidity': 82, 'sea_level': 1004, 'grnd_level': 1002}, 'visibility': 10000, 'wind': {'speed': 4.7, 'deg': 44, 'gust': 7.69}, 'clouds': {'all': 99}, 'dt': 1753406582, 'sys': {'country': 'CN', 'sunrise': 1753391596, 'sunset': 1753441090}, 'timezone': 28800, 'id': 1808926, 'name': 'Hangzhou', 'cod': 200}
+[format_weather] result=Hangzhou,CN
+温度29.65
+湿度82
+风速4.7
+天气阴，多云
+
+[query_weather] format_weather returned: Hangzhou,CN
+温度29.65
+湿度82
+风速4.7
+天气阴，多云
+
+[query_weather] called with city=杭州
+[fetch_weather] called with city=杭州
+[fetch_weather] params={'q': '杭州', 'appid': 'b322c305853216df8708d29ae81459f1', 'units': 'metric', 'lang': 'zh_cn'}
+[fetch_weather] HTTP status: 404
+[fetch_weather] Response text: {"cod":"404","message":"city not found"}
+[fetch_weather] HTTPStatusError: 404 Client error '404 Not Found' for url 'https://api.openweathermap.org/data/2.5/weather?q=%E6%9D%AD%E5%B7%9E&appid=b322c305853216df8708d29ae81459f1&units=metric&lang=zh_cn'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+[query_weather] fetch_weather returned: {'error': 'HTTP 错误:404'}
+[format_weather] called with data={'error': 'HTTP 错误:404'}
+[query_weather] format_weather returned: HTTP 错误:404
+[query_weather] called with city=hangzhou
+[fetch_weather] called with city=hangzhou
+[fetch_weather] params={'q': 'hangzhou', 'appid': 'b322c305853216df8708d29ae81459f1', 'units': 'metric', 'lang': 'zh_cn'}
+[fetch_weather] HTTP status: 200
+[fetch_weather] Response text: {"coord":{"lon":120.1614,"lat":30.2937},"weather":[{"id":804,"main":"Clouds","description":"阴，多云","icon":"04d"}],"base":"stations","main":{"temp":31.2,"feels_like":38.2,"temp_min":31.2,"temp_max":31.2,"pressure":1003,"humidity":75,"sea_level":1003,"grnd_level":1001},"visibility":10000,"wind":{"speed":4.96,"deg":43,"gust":7.62},"clouds":{"all":93},"dt":1753411528,"sys":{"country":"CN","sunrise":1753391596,"sunset":1753441090},"timezone":28800,"id":1808926,"name":"Hangzhou","cod":200}
+[fetch_weather] Response JSON: {'coord': {'lon': 120.1614, 'lat': 30.2937}, 'weather': [{'id': 804, 'main': 'Clouds', 'description': '阴，多云', 'icon': '04d'}], 'base': 'stations', 'main': {'temp': 31.2, 'feels_like': 38.2, 'temp_min': 31.2, 'temp_max': 31.2, 'pressure': 1003, 'humidity': 75, 'sea_level': 1003, 'grnd_level': 1001}, 'visibility': 10000, 'wind': {'speed': 4.96, 'deg': 43, 'gust': 7.62}, 'clouds': {'all': 93}, 'dt': 1753411528, 'sys': {'country': 'CN', 'sunrise': 1753391596, 'sunset': 1753441090}, 'timezone': 28800, 'id': 1808926, 'name': 'Hangzhou', 'cod': 200}
+[query_weather] fetch_weather returned: {'coord': {'lon': 120.1614, 'lat': 30.2937}, 'weather': [{'id': 804, 'main': 'Clouds', 'description': '阴，多云', 'icon': '04d'}], 'base': 'stations', 'main': {'temp': 31.2, 'feels_like': 38.2, 'temp_min': 31.2, 'temp_max': 31.2, 'pressure': 1003, 'humidity': 75, 'sea_level': 1003, 'grnd_level': 1001}, 'visibility': 10000, 'wind': {'speed': 4.96, 'deg': 43, 'gust': 7.62}, 'clouds': {'all': 93}, 'dt': 1753411528, 'sys': {'country': 'CN', 'sunrise': 1753391596, 'sunset': 1753441090}, 'timezone': 28800, 'id': 1808926, 'name': 'Hangzhou', 'cod': 200}
+[format_weather] called with data={'coord': {'lon': 120.1614, 'lat': 30.2937}, 'weather': [{'id': 804, 'main': 'Clouds', 'description': '阴，多云', 'icon': '04d'}], 'base': 'stations', 'main': {'temp': 31.2, 'feels_like': 38.2, 'temp_min': 31.2, 'temp_max': 31.2, 'pressure': 1003, 'humidity': 75, 'sea_level': 1003, 'grnd_level': 1001}, 'visibility': 10000, 'wind': {'speed': 4.96, 'deg': 43, 'gust': 7.62}, 'clouds': {'all': 93}, 'dt': 1753411528, 'sys': {'country': 'CN', 'sunrise': 1753391596, 'sunset': 1753441090}, 'timezone': 28800, 'id': 1808926, 'name': 'Hangzhou', 'cod': 200}
+[format_weather] result=Hangzhou,CN
+温度31.2
+湿度75
+风速4.96
+天气阴，多云
+
+[query_weather] format_weather returned: Hangzhou,CN
+温度31.2
+湿度75
+风速4.96
+天气阴，多云
+
+[query_weather] called with city=hangzhou
+[fetch_weather] called with city=hangzhou
+[fetch_weather] params={'q': 'hangzhou', 'appid': 'b322c305853216df8708d29ae81459f1', 'units': 'metric', 'lang': 'zh_cn'}
+[fetch_weather] HTTP status: 200
+[fetch_weather] Response text: {"coord":{"lon":120.1614,"lat":30.2937},"weather":[{"id":804,"main":"Clouds","description":"阴，多云","icon":"04d"}],"base":"stations","main":{"temp":31.7,"feels_like":38.7,"temp_min":31.7,"temp_max":31.7,"pressure":1002,"humidity":70,"sea_level":1002,"grnd_level":1000},"visibility":10000,"wind":{"speed":6.31,"deg":57,"gust":9.85},"clouds":{"all":88},"dt":1753422592,"sys":{"country":"CN","sunrise":1753391596,"sunset":1753441090},"timezone":28800,"id":1808926,"name":"Hangzhou","cod":200}
+[fetch_weather] Response JSON: {'coord': {'lon': 120.1614, 'lat': 30.2937}, 'weather': [{'id': 804, 'main': 'Clouds', 'description': '阴，多云', 'icon': '04d'}], 'base': 'stations', 'main': {'temp': 31.7, 'feels_like': 38.7, 'temp_min': 31.7, 'temp_max': 31.7, 'pressure': 1002, 'humidity': 70, 'sea_level': 1002, 'grnd_level': 1000}, 'visibility': 10000, 'wind': {'speed': 6.31, 'deg': 57, 'gust': 9.85}, 'clouds': {'all': 88}, 'dt': 1753422592, 'sys': {'country': 'CN', 'sunrise': 1753391596, 'sunset': 1753441090}, 'timezone': 28800, 'id': 1808926, 'name': 'Hangzhou', 'cod': 200}
+[query_weather] fetch_weather returned: {'coord': {'lon': 120.1614, 'lat': 30.2937}, 'weather': [{'id': 804, 'main': 'Clouds', 'description': '阴，多云', 'icon': '04d'}], 'base': 'stations', 'main': {'temp': 31.7, 'feels_like': 38.7, 'temp_min': 31.7, 'temp_max': 31.7, 'pressure': 1002, 'humidity': 70, 'sea_level': 1002, 'grnd_level': 1000}, 'visibility': 10000, 'wind': {'speed': 6.31, 'deg': 57, 'gust': 9.85}, 'clouds': {'all': 88}, 'dt': 1753422592, 'sys': {'country': 'CN', 'sunrise': 1753391596, 'sunset': 1753441090}, 'timezone': 28800, 'id': 1808926, 'name': 'Hangzhou', 'cod': 200}
+[format_weather] called with data={'coord': {'lon': 120.1614, 'lat': 30.2937}, 'weather': [{'id': 804, 'main': 'Clouds', 'description': '阴，多云', 'icon': '04d'}], 'base': 'stations', 'main': {'temp': 31.7, 'feels_like': 38.7, 'temp_min': 31.7, 'temp_max': 31.7, 'pressure': 1002, 'humidity': 70, 'sea_level': 1002, 'grnd_level': 1000}, 'visibility': 10000, 'wind': {'speed': 6.31, 'deg': 57, 'gust': 9.85}, 'clouds': {'all': 88}, 'dt': 1753422592, 'sys': {'country': 'CN', 'sunrise': 1753391596, 'sunset': 1753441090}, 'timezone': 28800, 'id': 1808926, 'name': 'Hangzhou', 'cod': 200}
+[format_weather] result=Hangzhou,CN
+温度31.7
+湿度70
+风速6.31
+天气阴，多云
+
+[query_weather] format_weather returned: Hangzhou,CN
+温度31.7
+湿度70
+风速6.31
+天气阴，多云
+
+[query_weather] called with city=hangzhou
+[fetch_weather] called with city=hangzhou
+[fetch_weather] params={'q': 'hangzhou', 'appid': 'b322c305853216df8708d29ae81459f1', 'units': 'metric', 'lang': 'zh_cn'}
+[fetch_weather] HTTP status: 200
+[fetch_weather] Response text: {"coord":{"lon":120.1614,"lat":30.2937},"weather":[{"id":804,"main":"Clouds","description":"阴，多云","icon":"04d"}],"base":"stations","main":{"temp":30.47,"feels_like":37.33,"temp_min":30.47,"temp_max":30.47,"pressure":1002,"humidity":74,"sea_level":1002,"grnd_level":999},"visibility":10000,"wind":{"speed":5.38,"deg":65,"gust":10.42},"clouds":{"all":86},"dt":1753429232,"sys":{"country":"CN","sunrise":1753391596,"sunset":1753441090},"timezone":28800,"id":1808926,"name":"Hangzhou","cod":200}
+[fetch_weather] Response JSON: {'coord': {'lon': 120.1614, 'lat': 30.2937}, 'weather': [{'id': 804, 'main': 'Clouds', 'description': '阴，多云', 'icon': '04d'}], 'base': 'stations', 'main': {'temp': 30.47, 'feels_like': 37.33, 'temp_min': 30.47, 'temp_max': 30.47, 'pressure': 1002, 'humidity': 74, 'sea_level': 1002, 'grnd_level': 999}, 'visibility': 10000, 'wind': {'speed': 5.38, 'deg': 65, 'gust': 10.42}, 'clouds': {'all': 86}, 'dt': 1753429232, 'sys': {'country': 'CN', 'sunrise': 1753391596, 'sunset': 1753441090}, 'timezone': 28800, 'id': 1808926, 'name': 'Hangzhou', 'cod': 200}
+[query_weather] fetch_weather returned: {'coord': {'lon': 120.1614, 'lat': 30.2937}, 'weather': [{'id': 804, 'main': 'Clouds', 'description': '阴，多云', 'icon': '04d'}], 'base': 'stations', 'main': {'temp': 30.47, 'feels_like': 37.33, 'temp_min': 30.47, 'temp_max': 30.47, 'pressure': 1002, 'humidity': 74, 'sea_level': 1002, 'grnd_level': 999}, 'visibility': 10000, 'wind': {'speed': 5.38, 'deg': 65, 'gust': 10.42}, 'clouds': {'all': 86}, 'dt': 1753429232, 'sys': {'country': 'CN', 'sunrise': 1753391596, 'sunset': 1753441090}, 'timezone': 28800, 'id': 1808926, 'name': 'Hangzhou', 'cod': 200}
+[format_weather] called with data={'coord': {'lon': 120.1614, 'lat': 30.2937}, 'weather': [{'id': 804, 'main': 'Clouds', 'description': '阴，多云', 'icon': '04d'}], 'base': 'stations', 'main': {'temp': 30.47, 'feels_like': 37.33, 'temp_min': 30.47, 'temp_max': 30.47, 'pressure': 1002, 'humidity': 74, 'sea_level': 1002, 'grnd_level': 999}, 'visibility': 10000, 'wind': {'speed': 5.38, 'deg': 65, 'gust': 10.42}, 'clouds': {'all': 86}, 'dt': 1753429232, 'sys': {'country': 'CN', 'sunrise': 1753391596, 'sunset': 1753441090}, 'timezone': 28800, 'id': 1808926, 'name': 'Hangzhou', 'cod': 200}
+[format_weather] result=Hangzhou,CN
+温度30.47
+湿度74
+风速5.38
+天气阴，多云
+
+[query_weather] format_weather returned: Hangzhou,CN
+温度30.47
+湿度74
+风速5.38
+天气阴，多云
+
+[query_weather] called with city=hangzhou
+[fetch_weather] called with city=hangzhou
+[fetch_weather] params={'q': 'hangzhou', 'appid': 'b322c305853216df8708d29ae81459f1', 'units': 'metric', 'lang': 'zh_cn'}
+[fetch_weather] HTTP status: 200
+[fetch_weather] Response text: {"coord":{"lon":120.1614,"lat":30.2937},"weather":[{"id":804,"main":"Clouds","description":"阴，多云","icon":"04d"}],"base":"stations","main":{"temp":30.47,"feels_like":37.33,"temp_min":30.47,"temp_max":30.47,"pressure":1002,"humidity":74,"sea_level":1002,"grnd_level":999},"visibility":10000,"wind":{"speed":5.38,"deg":65,"gust":10.42},"clouds":{"all":86},"dt":1753428917,"sys":{"country":"CN","sunrise":1753391596,"sunset":1753441090},"timezone":28800,"id":1808926,"name":"Hangzhou","cod":200}
+[fetch_weather] Response JSON: {'coord': {'lon': 120.1614, 'lat': 30.2937}, 'weather': [{'id': 804, 'main': 'Clouds', 'description': '阴，多云', 'icon': '04d'}], 'base': 'stations', 'main': {'temp': 30.47, 'feels_like': 37.33, 'temp_min': 30.47, 'temp_max': 30.47, 'pressure': 1002, 'humidity': 74, 'sea_level': 1002, 'grnd_level': 999}, 'visibility': 10000, 'wind': {'speed': 5.38, 'deg': 65, 'gust': 10.42}, 'clouds': {'all': 86}, 'dt': 1753428917, 'sys': {'country': 'CN', 'sunrise': 1753391596, 'sunset': 1753441090}, 'timezone': 28800, 'id': 1808926, 'name': 'Hangzhou', 'cod': 200}
+[query_weather] fetch_weather returned: {'coord': {'lon': 120.1614, 'lat': 30.2937}, 'weather': [{'id': 804, 'main': 'Clouds', 'description': '阴，多云', 'icon': '04d'}], 'base': 'stations', 'main': {'temp': 30.47, 'feels_like': 37.33, 'temp_min': 30.47, 'temp_max': 30.47, 'pressure': 1002, 'humidity': 74, 'sea_level': 1002, 'grnd_level': 999}, 'visibility': 10000, 'wind': {'speed': 5.38, 'deg': 65, 'gust': 10.42}, 'clouds': {'all': 86}, 'dt': 1753428917, 'sys': {'country': 'CN', 'sunrise': 1753391596, 'sunset': 1753441090}, 'timezone': 28800, 'id': 1808926, 'name': 'Hangzhou', 'cod': 200}
+[format_weather] called with data={'coord': {'lon': 120.1614, 'lat': 30.2937}, 'weather': [{'id': 804, 'main': 'Clouds', 'description': '阴，多云', 'icon': '04d'}], 'base': 'stations', 'main': {'temp': 30.47, 'feels_like': 37.33, 'temp_min': 30.47, 'temp_max': 30.47, 'pressure': 1002, 'humidity': 74, 'sea_level': 1002, 'grnd_level': 999}, 'visibility': 10000, 'wind': {'speed': 5.38, 'deg': 65, 'gust': 10.42}, 'clouds': {'all': 86}, 'dt': 1753428917, 'sys': {'country': 'CN', 'sunrise': 1753391596, 'sunset': 1753441090}, 'timezone': 28800, 'id': 1808926, 'name': 'Hangzhou', 'cod': 200}
+[format_weather] result=Hangzhou,CN
+温度30.47
+湿度74
+风速5.38
+天气阴，多云
+
+[query_weather] format_weather returned: Hangzhou,CN
+温度30.47
+湿度74
+风速5.38
+天气阴，多云
+
+[query_weather] called with city=hangzhou
+[fetch_weather] called with city=hangzhou
+[fetch_weather] params={'q': 'hangzhou', 'appid': 'b322c305853216df8708d29ae81459f1', 'units': 'metric', 'lang': 'zh_cn'}
+[fetch_weather] HTTP status: 200
+[fetch_weather] Response text: {"coord":{"lon":120.1614,"lat":30.2937},"weather":[{"id":804,"main":"Clouds","description":"阴，多云","icon":"04d"}],"base":"stations","main":{"temp":30.4,"feels_like":35.77,"temp_min":30.4,"temp_max":30.4,"pressure":1002,"humidity":69,"sea_level":1002,"grnd_level":999},"visibility":10000,"wind":{"speed":5.38,"deg":65,"gust":10.42},"clouds":{"all":86},"dt":1753430928,"sys":{"country":"CN","sunrise":1753391596,"sunset":1753441090},"timezone":28800,"id":1808926,"name":"Hangzhou","cod":200}
+[fetch_weather] Response JSON: {'coord': {'lon': 120.1614, 'lat': 30.2937}, 'weather': [{'id': 804, 'main': 'Clouds', 'description': '阴，多云', 'icon': '04d'}], 'base': 'stations', 'main': {'temp': 30.4, 'feels_like': 35.77, 'temp_min': 30.4, 'temp_max': 30.4, 'pressure': 1002, 'humidity': 69, 'sea_level': 1002, 'grnd_level': 999}, 'visibility': 10000, 'wind': {'speed': 5.38, 'deg': 65, 'gust': 10.42}, 'clouds': {'all': 86}, 'dt': 1753430928, 'sys': {'country': 'CN', 'sunrise': 1753391596, 'sunset': 1753441090}, 'timezone': 28800, 'id': 1808926, 'name': 'Hangzhou', 'cod': 200}
+[query_weather] fetch_weather returned: {'coord': {'lon': 120.1614, 'lat': 30.2937}, 'weather': [{'id': 804, 'main': 'Clouds', 'description': '阴，多云', 'icon': '04d'}], 'base': 'stations', 'main': {'temp': 30.4, 'feels_like': 35.77, 'temp_min': 30.4, 'temp_max': 30.4, 'pressure': 1002, 'humidity': 69, 'sea_level': 1002, 'grnd_level': 999}, 'visibility': 10000, 'wind': {'speed': 5.38, 'deg': 65, 'gust': 10.42}, 'clouds': {'all': 86}, 'dt': 1753430928, 'sys': {'country': 'CN', 'sunrise': 1753391596, 'sunset': 1753441090}, 'timezone': 28800, 'id': 1808926, 'name': 'Hangzhou', 'cod': 200}
+[format_weather] called with data={'coord': {'lon': 120.1614, 'lat': 30.2937}, 'weather': [{'id': 804, 'main': 'Clouds', 'description': '阴，多云', 'icon': '04d'}], 'base': 'stations', 'main': {'temp': 30.4, 'feels_like': 35.77, 'temp_min': 30.4, 'temp_max': 30.4, 'pressure': 1002, 'humidity': 69, 'sea_level': 1002, 'grnd_level': 999}, 'visibility': 10000, 'wind': {'speed': 5.38, 'deg': 65, 'gust': 10.42}, 'clouds': {'all': 86}, 'dt': 1753430928, 'sys': {'country': 'CN', 'sunrise': 1753391596, 'sunset': 1753441090}, 'timezone': 28800, 'id': 1808926, 'name': 'Hangzhou', 'cod': 200}
+[format_weather] result=Hangzhou,CN
+温度30.4
+湿度69
+风速5.38
+天气阴，多云
+
+[query_weather] format_weather returned: Hangzhou,CN
+温度30.4
+湿度69
+风速5.38
+天气阴，多云
+
+[query_weather] called with city=hangzhou
+[fetch_weather] called with city=hangzhou
+[fetch_weather] params={'q': 'hangzhou', 'appid': 'b322c305853216df8708d29ae81459f1', 'units': 'metric', 'lang': 'zh_cn'}
+[fetch_weather] HTTP status: 200
+[fetch_weather] Response text: {"coord":{"lon":120.1614,"lat":30.2937},"weather":[{"id":500,"main":"Rain","description":"小雨","icon":"10d"}],"base":"stations","main":{"temp":29.72,"feels_like":36.56,"temp_min":29.72,"temp_max":29.72,"pressure":1001,"humidity":79,"sea_level":1001,"grnd_level":999},"visibility":10000,"wind":{"speed":6.01,"deg":61,"gust":11.31},"rain":{"1h":0.63},"clouds":{"all":69},"dt":1753432428,"sys":{"country":"CN","sunrise":1753391596,"sunset":1753441090},"timezone":28800,"id":1808926,"name":"Hangzhou","cod":200}
+[fetch_weather] Response JSON: {'coord': {'lon': 120.1614, 'lat': 30.2937}, 'weather': [{'id': 500, 'main': 'Rain', 'description': '小雨', 'icon': '10d'}], 'base': 'stations', 'main': {'temp': 29.72, 'feels_like': 36.56, 'temp_min': 29.72, 'temp_max': 29.72, 'pressure': 1001, 'humidity': 79, 'sea_level': 1001, 'grnd_level': 999}, 'visibility': 10000, 'wind': {'speed': 6.01, 'deg': 61, 'gust': 11.31}, 'rain': {'1h': 0.63}, 'clouds': {'all': 69}, 'dt': 1753432428, 'sys': {'country': 'CN', 'sunrise': 1753391596, 'sunset': 1753441090}, 'timezone': 28800, 'id': 1808926, 'name': 'Hangzhou', 'cod': 200}
+[query_weather] fetch_weather returned: {'coord': {'lon': 120.1614, 'lat': 30.2937}, 'weather': [{'id': 500, 'main': 'Rain', 'description': '小雨', 'icon': '10d'}], 'base': 'stations', 'main': {'temp': 29.72, 'feels_like': 36.56, 'temp_min': 29.72, 'temp_max': 29.72, 'pressure': 1001, 'humidity': 79, 'sea_level': 1001, 'grnd_level': 999}, 'visibility': 10000, 'wind': {'speed': 6.01, 'deg': 61, 'gust': 11.31}, 'rain': {'1h': 0.63}, 'clouds': {'all': 69}, 'dt': 1753432428, 'sys': {'country': 'CN', 'sunrise': 1753391596, 'sunset': 1753441090}, 'timezone': 28800, 'id': 1808926, 'name': 'Hangzhou', 'cod': 200}
+[format_weather] called with data={'coord': {'lon': 120.1614, 'lat': 30.2937}, 'weather': [{'id': 500, 'main': 'Rain', 'description': '小雨', 'icon': '10d'}], 'base': 'stations', 'main': {'temp': 29.72, 'feels_like': 36.56, 'temp_min': 29.72, 'temp_max': 29.72, 'pressure': 1001, 'humidity': 79, 'sea_level': 1001, 'grnd_level': 999}, 'visibility': 10000, 'wind': {'speed': 6.01, 'deg': 61, 'gust': 11.31}, 'rain': {'1h': 0.63}, 'clouds': {'all': 69}, 'dt': 1753432428, 'sys': {'country': 'CN', 'sunrise': 1753391596, 'sunset': 1753441090}, 'timezone': 28800, 'id': 1808926, 'name': 'Hangzhou', 'cod': 200}
+[format_weather] result=Hangzhou,CN
+温度29.72
+湿度79
+风速6.01
+天气小雨
+
+[query_weather] format_weather returned: Hangzhou,CN
+温度29.72
+湿度79
+风速6.01
+天气小雨
+
